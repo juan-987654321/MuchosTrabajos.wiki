@@ -1,0 +1,43 @@
+<html>
+<body bgcolor="red">
+<h1><center><i>hola</i></center></h1>
+<br>
+<marquee>Bien O no</marquee>
+<hr>
+<hr color=red>
+<ul>
+<u>
+<li>xxx</li>
+<li>xxx</li>
+<li>xxx</li>
+</u>
+</ul>
+
+
+<br>
+
+<center><h1>TITULO PRINCIPAL</h1></center>
+<br>
+
+<hr>
+Ejemplo 1
+<hr size=5 width=50% color ="red" align=left>
+Ejemplo 2
+<hr size=5 width=50% color ="blue" align=right>
+Ejemplo 3
+<hr size=5 width=50% color ="yellow" align=center>
+Ejemplo 4
+<br>
+
+
+<ul>
+<li type="disk">ejemplo 1</li>
+<li type="circle">ejemplo 2</li>
+<li type="square">ejemplo 3</li>
+</ul>
+
+</Body>
+</html>
+
+
+
